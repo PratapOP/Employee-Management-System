@@ -1,0 +1,7 @@
+# Requirements for Employee Management System
+# Most dependencies are part of the Python standard library
+
+# GUI Framework - typically included with Python installation
+# If not available, can be installed with:
+# pip install tk
+tk>=8.6.0
